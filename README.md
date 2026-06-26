@@ -3,7 +3,7 @@
 This project analyzes sales data for **EmporiUm**, a virtual student bookstore that blends in‑store and online sales. The goal is to highlight key insights for the regional sales team, including trends over time, category performance, state‑level comparisons, and top‑selling books.
 
 ## Project Scope
-For this capstone, I will focus on the **Massachusetts territory**, managed by **Bo Heap**.  
+For this capstone, I will focus on the **Northeast Region**. 
 The project will:
 - Clean, model, and analyze business data using Power BI
 - Create a report with at least two pages, each with descriptive headers
@@ -17,7 +17,9 @@ The project will:
 - Power BI report file: `Ruiz_Capstone3.pbix`
 - GitHub repository with daily commits demonstrating progress
 - Short README (this file) describing the project
-- 10‑minute video walkthrough of the report and analysis, linked here once complete
+- 10‑minute video walkthrough of the report and analysis, linked here: 
+https://yearuptemp-my.sharepoint.com/:v:/g/personal/mruiz3_my_yearupunited_org/IQB9xAVy3A0uQKgQHZeIBTL4AQoM66pyb3ETjWS5a2uEG28?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=rBegcd
+
 - 5‑minute live presentation highlighting key insights
 - Final report published to the class Power BI workspace
 
